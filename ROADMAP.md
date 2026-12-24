@@ -9,7 +9,7 @@ ref noted; each row is a cached claim, so re-check before relying on it.
 | 1 | `APP.live` launch-gate test (`tests/app-live-gate.spec.ts`): fails when `APP.live` is true and community#114 is not closed/completed | Done (#50) | nothing |
 | 2 | Flip `APP.live` to true (lights up nav "Sign in" and the /community CTA) | **UNVERIFIED, held** (#32). Needs the deployed community CSAM/NCMEC pipeline read by the PM or CireSnave; community#114 is open at 2026-12-12 | community#114; CireSnave (board 89, 76) |
 | 3 | Newsletter provisioning (`docs/newsletter-provisioning.md`): listmonk on the VPS, redeploy after env vars are set | Docs merged (0.1.3); provisioning is an ops step, not mine | CireSnave / PM |
-| 4 | Weekly dependency pass (dependabot grouped weekly; typescript held at 6; css-what advisories wait on an svgo release that accepts css-what 8) | Ongoing | nothing |
+| 4 | Weekly dependency pass (dependabot grouped weekly; typescript held at 6; svgo is overridden to css-select 7 / css-what 8.1 for the domutils and css-what advisories; remove the override once an svgo release with svg/svgo#2357 reaches us, noted 2026-12-24) | Ongoing | nothing |
 | 5 | Weekly issue sweep until each open issue is decided (`tools/issue-disposition.sh`) | Ongoing | nothing |
 
 Not on this roadmap: the Community platform (project ②, `ThinkersJournal/community`) and any
